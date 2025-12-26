@@ -101,7 +101,7 @@ export function CollectionCard({ collection, onUpdate }: CollectionCardProps) {
     <>
       <div className="relative group">
         <Card className="absolute w-[98%] h-full bg-muted rounded-3xl border-none bg-gray-100 group-hover:rotate-2 transition-transform duration-300" />
-        <Card onClick={handleClick} className="relative cursor-pointer hover:-translate-y-2 transition-all rounded-3xl bg-gradient-to-b from-white to-green-50/50 border-gray-200">
+        <Card onClick={handleClick} className="relative cursor-pointer hover:-translate-y-2 transition-all rounded-3xl bg-gradient-to-b from-white to-gray-50/50 border-gray-200">
           <CardContent className="p-6">
             <div className="flex flex-col h-[120px]">
               <div className="flex items-start justify-between gap-4">

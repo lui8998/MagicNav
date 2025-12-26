@@ -223,7 +223,7 @@ export function Header({
                     <Button 
                       variant="ghost" 
                       id="radix-:r0:-trigger-radix-:r1:" 
-                      className="group inline-flex h-12 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50 group"
+                      className="group inline-flex h-10 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50 group"
                     >
                       Collections
                       <ChevronDown width="15" height="15" className="relative top-[1px] ml-1 h-3 w-3 transition duration-300 group-data-[state=open]:rotate-180" aria-hidden="true" />
@@ -273,7 +273,7 @@ export function Header({
                     }}
                     variant="ghost" 
                     asChild
-                    className="group inline-flex h-12 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50"
+                    className="group inline-flex h-10 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50"
                   >
                     <Link href={item.url} target={item.target} rel="noopener">
                       {item.name}
@@ -289,7 +289,7 @@ export function Header({
                     <DropdownMenuTrigger asChild>
                       <Button 
                         variant="ghost" 
-                        className="group inline-flex h-12 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50 group"
+                        className="group inline-flex h-10 w-max items-center justify-center rounded-full bg-background px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/50 data-[state=open]:bg-accent/50 group"
                       >
                         {isMobile ? (
                           <Menu width="15" height="15" className="h-3 w-3" />
@@ -338,14 +338,13 @@ export function Header({
           variant="outline" 
           size="sm"
           onClick={() => setDialogOpen(true)}
-          className="h-10 rounded-full px-3 text-xs"
           aria-label="New Bookmark"
         >
           <Plus className="h-4 w-4" />
         </Button>
           </>
         )}
-        <Button asChild variant="outline" size="sm" className="h-10 rounded-full px-3 text-xs">
+        <Button asChild variant="outline" size="sm">
           <Link href="/admin/collections" aria-label="Admin">
             <Settings className="h-4 w-4" />
           </Link>

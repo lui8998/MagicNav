@@ -66,6 +66,8 @@ export function EditBookmarkDialog({
     icon: bookmark.icon || "",
   });
   const [availableIcons, setAvailableIcons] = useState<string[]>([]);
+  const [localIcon, setLocalIcon] = useState<File | null>(null);
+  const [localIconUrl, setLocalIconUrl] = useState<string | null>(null);
 
   useEffect(() => {
     if (open) {
@@ -175,6 +177,70 @@ export function EditBookmarkDialog({
     }
   };
 
+  // Download icon to server button function
+  const handleDownloadIconToServer = async () => {
+    if (!formData.icon) return;
+    
+    try {
+      setLoading(true);
+      const response = await fetch('/api/icon/download', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ url: formData.icon })
+      });
+      
+      const data = await response.json();
+      
+      if (!response.ok) {
+        throw new Error(data.error || 'Failed to download icon to server');
+      }
+      
+      // 下载成功后，更新本地图标状态
+      setLocalIconUrl(data.image.url);
+      // 自动替换当前图标URL为服务器本地图标URL
+      setFormData(prev => ({
+        ...prev,
+        icon: data.image.url
+      }));
+      
+      // 显示成功消息
+      setError('');
+    } catch (error) {
+      console.error("Failed to download icon to server:", error);
+      setError('Failed to download icon to server');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  // Upload icon button function
+  const handleUploadIcon = () => {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    input.onchange = (e) => {
+      const file = (e.target as HTMLInputElement).files?.[0];
+      if (file) {
+        const url = URL.createObjectURL(file);
+        setLocalIcon(file);
+        setLocalIconUrl(url);
+      }
+    };
+    input.click();
+  };
+
+  // Replace with local icon button function
+  const handleReplaceWithLocal = () => {
+    if (localIconUrl) {
+      setFormData(prev => ({
+        ...prev,
+        icon: localIconUrl
+      }));
+    }
+  };
+
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent>
@@ -258,11 +324,12 @@ export function EditBookmarkDialog({
             <div className="flex gap-2">
               <div className="flex-1">
                 <Input
-                  type="url"
+                  type="text"
                   value={formData.icon}
                   onChange={(e) =>
                     setFormData((prev) => ({ ...prev, icon: e.target.value }))
                   }
+                  placeholder="https://example.com/favicon.ico or /bookmarkicon/icon.png"
                 />
               </div>
               {formData.icon && (
@@ -278,6 +345,54 @@ export function EditBookmarkDialog({
                 </div>
               )}
             </div>
+            
+            {/* Icon management buttons */}
+            <div className="flex flex-wrap gap-2 mt-2">
+              <Button
+                onClick={handleDownloadIconToServer}
+                variant="outline"
+                size="sm"
+                disabled={!formData.icon || loading}
+                className="flex items-center gap-1"
+              >
+                {loading ? 'Downloading...' : 'Save icon to server'}
+              </Button>
+              <Button
+                onClick={handleUploadIcon}
+                variant="outline"
+                size="sm"
+                className="flex items-center gap-1"
+              >
+                Upload icon
+              </Button>
+              <Button
+                onClick={handleReplaceWithLocal}
+                variant="outline"
+                size="sm"
+                disabled={!localIconUrl}
+                className="flex items-center gap-1"
+              >
+                Replace with local
+              </Button>
+              <div className="ml-auto text-sm text-gray-500 flex items-center">
+                {localIconUrl ? 'Server icon available' : 'No server icon'}
+              </div>
+            </div>
+            
+            {/* Server icon preview */}
+            {localIconUrl && (
+              <div className="mt-2">
+                <Label className="text-sm text-gray-500">Server icon preview</Label>
+                <div className="mt-1 p-2 border rounded">
+                  <img
+                    src={localIconUrl}
+                    alt="Server icon preview"
+                    className="w-12 h-12 object-contain"
+                  />
+                </div>
+              </div>
+            )}
+            
             {availableIcons.length > 0 && (
               <div className="mt-2">
                 <Label className="text-sm text-gray-500">选择图标</Label>

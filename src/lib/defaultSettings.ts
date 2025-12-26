@@ -10,7 +10,7 @@ export const defaultSettings: SettingItem[] = [
   // 基础设置
   {
     key: "websiteName",
-    value: "Pintree",
+    value: "MagicNav",
     type: "string",
     group: "basic",
     description: "网站名称"
@@ -31,7 +31,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "copyrightText",
-    value: "© 2024 Pintree. All rights reserved.",
+    value: "© 2025 MagicNav. All rights reserved."},{
     type: "string",
     group: "basic",
     description: "版权信息"
@@ -48,14 +48,14 @@ export const defaultSettings: SettingItem[] = [
     value: "true",
     type: "boolean",
     group: "basic",
-    description: "是否显示Powered by Pintree"
+    description: "是否显示Powered by MagicNav"
   },
 
 
   // 社交媒体链接
   {
     key: "githubUrl",
-    value: "https://github.com/Pintree-io/pintree",
+    value: "https://github.com/Qyet/MagicNav",
     type: "string",
     group: "basic",
     description: "GitHub链接"
@@ -69,49 +69,49 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "twitterUrl",
-    value: "https://x.com/pintree_io",
+    value: "https://x.com/Qyet",
     type: "string",
     group: "basic",
     description: "Twitter链接"
   },
   {
     key: "youtubeUrl",
-    value: "https://www.youtube.com/channel/UCMvuKFthQyn4eKgJwklOMrw",
+    value: "https://www.youtube.com/channel/Qyet",
     type: "string",
     group: "basic",
     description: "YouTube频道链接"
   },
   {
     key: "linkedinUrl",
-    value: "https://linkedin.com/company/pintree",
+    value: "https://linkedin.com/company/yourcompany",
     type: "string",
     group: "basic",
     description: "LinkedIn链接"
   },
   {
     key: "weixinUrl",
-    value: "https://weixin.qq.com/pintree",
+    value: "https://weixin.qq.com/Qyet",
     type: "string",
     group: "basic",
     description: "微信公众号链接"
   },
   {
     key: "weiboUrl",
-    value: "https://weibo.com/pintree",
+    value: "https://weibo.com/Qyet",
     type: "string",
     group: "basic",
     description: "微博主页链接"
   },
   {
     key: "bilibiliUrl",
-    value: "https://dribbble.com/Pintree",
+    value: "https://dribbble.com/Qyet",
     type: "string",
     group: "basic",
     description: "B站主页链接"
   },
   {
     key: "zhihuUrl",
-    value: "https://zhihu.com/people/pintree",
+    value: "https://zhihu.com/people/Qyet",
     type: "string",
     group: "basic",
     description: "知乎主页链接"
@@ -120,14 +120,14 @@ export const defaultSettings: SettingItem[] = [
   // SEO设置
   {
     key: "siteTitle",
-    value: "Pintree - Smart Bookmark Management & Organization Platform",
+    value: "MagicNav - Smart Bookmark Management & Organization Platform",
     type: "string",
     group: "seo",
     description: "网站标题"
   },
   {
     key: "description",
-    value: "Organize, manage and share your bookmarks efficiently with Pintree. Features AI-powered organization, custom collections, and seamless bookmark sharing for enhanced productivity.",
+    value: "Organize, manage and share your bookmarks efficiently with MagicNav. Features AI-powered organization, custom collections, and seamless bookmark sharing for enhanced productivity.",
     type: "string",
     group: "seo",
     description: "网站描述"
@@ -141,14 +141,14 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "siteUrl",
-    value: "https://pintree.io",
+    value: "https://maiju.tech",
     type: "string",
     group: "seo",
     description: "网站URL"
   },
   {
     key: "ogImage",
-    value: "https://pintree.io/og-image.png",
+    value: "https://maiju.tech/og-image.png",
     type: "string",
     group: "seo",
     description: "社交分享图片"
@@ -162,7 +162,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "author",
-    value: "Pintree Team",
+    value: "Qyet",
     type: "string",
     group: "seo",
     description: "作者信息"
@@ -243,14 +243,14 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "ctaButtonText",
-    value: "Claim your Pintree",
+    value: "Claim your MagicNav",
     type: "string",
     group: "feature",
     description: "CTA按钮文字"
   },
   {
     key: "ctaButtonLink",
-    value: "https://pintree.io",
+    value: "https://maiju.tech",
     type: "string",
     group: "feature",
     description: "CTA按钮链接"
@@ -278,7 +278,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "heroBannerDescription",
-    value: "Create, manage and share personalized bookmark collections with Pintree",
+    value: "Create, manage and share personalized bookmark collections with MagicNav",
     type: "string",
     group: "feature",
     description: "Hero Banner描述"
@@ -292,14 +292,14 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "heroBannerButtonText",
-    value: "Pintree.io",
+    value: "MagicNav",
     type: "string",
     group: "feature",
     description: "Hero Banner按钮文字"
   },
   {
     key: "heroBannerButtonLink",
-    value: "https://pintree.io",
+    value: "https://maiju.tech",
     type: "string",
     group: "feature",
     description: "Hero Banner按钮链接"
@@ -362,7 +362,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "carouselImageHyperlinks",
-    value: "https://pintree.io|https://pintree.io|https://pintree.io|https://pintree.io|https://pintree.io|https://pintree.io",
+    value: "https://maiju.tech|https://maiju.tech|https://maiju.tech|https://maiju.tech|https://maiju.tech|https://maiju.tech",
     type: "json",
     group: "feature",
     description: "轮播图片跳转链接"
@@ -376,7 +376,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "topBannerTitle",
-    value: "Pintree 1.0 Launched",
+    value: "MagicNav 1.0 Launched",
     type: "string",
     group: "feature",
     description: "Banner标题"
@@ -397,7 +397,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "topBannerButtonLink",
-    value: "https://github.com/Pintree-io/pintree",
+    value: "https://github.com/Qyet/MagicNav  ",
     type: "string",
     group: "feature",
     description: "Banner按钮链接"
@@ -411,7 +411,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "sidebarAdsDescription",
-    value: "Pintree helps you collect, organize and share your favorite websites in a beautiful way",
+    value: "MagicNav helps you collect, organize and share your favorite websites in a beautiful way",
     type: "string",
     group: "feature",
     description: "侧边栏广告描述"
@@ -432,7 +432,7 @@ export const defaultSettings: SettingItem[] = [
   },
   {
     key: "sidebarAdsButtonUrl",
-    value: "https://github.com/Pintree-io/pintree",
+    value: "https://github.com/Qyet/MagicNav",
     type: "string",
     group: "feature",
     description: "侧边栏广告按钮链接"
@@ -444,7 +444,7 @@ export const defaultSettings: SettingItem[] = [
       {
         "id": "home",
         "name": "Home",
-        "url": "https://pintree.io",
+        "url": "https://maiju.tech",
         "target": "_blank",
         "enabled": true,
         "sortOrder": 1
@@ -452,7 +452,7 @@ export const defaultSettings: SettingItem[] = [
       {
         "id": "docs",
         "name": "📗 Docs",
-        "url": "https://docs.pintree.io",
+        "url": "https://maiju.tech",
         "target": "_blank",
         "enabled": true,
         "sortOrder": 2
@@ -460,7 +460,7 @@ export const defaultSettings: SettingItem[] = [
       {
         "id": "github",
         "name": "Github",
-        "url": "https://github.com/pintree-io",
+        "url": "https://github.com/Qyet/MagicNav",
         "target": "_blank",
         "enabled": true,
         "sortOrder": 3

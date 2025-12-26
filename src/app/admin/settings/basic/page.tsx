@@ -57,7 +57,7 @@ export default function BasicSettingsPage() {
     contactEmail: "",
     googleAnalyticsId: "",
     clarityId: "",
-    showPoweredBy: "true", // 默认显示Powered by Pintree
+    showPoweredBy: "true", // 默认显示Powered by MagicNav
   });
 
   // 加载设置数据

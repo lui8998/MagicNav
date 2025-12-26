@@ -32,22 +32,24 @@ export default function CollectionsPage() {
     <div className="flex-1 flex flex-col">
       <AdminHeader title="Collections">
         <Button
+          size="sm"
           onClick={() => {
             setIsCreateDialogOpen(true);
           }}
           className="bg-primary text-primary-foreground hover:bg-primary/90"
         >
-          <Plus className="w-4 h-4 mr-2" />
-          New Collection
+          <Plus className="w-4 h-4" />
+          <span className="hidden sm:inline ml-2">New Collection</span>
         </Button>
         <Button
+          size="sm"
           variant="outline"
           onClick={() => {
             setIsImportDialogOpen(true);
           }}
         >
-          <Upload className="w-4 h-4 mr-2" />
-          Import
+          <Upload className="w-4 h-4" />
+          <span className="hidden sm:inline ml-2">Import</span>
         </Button>
       </AdminHeader>
 

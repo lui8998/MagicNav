@@ -17,7 +17,7 @@ export function Button({
     <button
       className={`
         inline-flex items-center justify-center rounded-md font-medium
-        ${variant === 'primary' ? 'bg-green-600 text-white hover:bg-green-700' : ''}
+        ${variant === 'primary' ? 'bg-primary text-primary-foreground hover:bg-primary/90' : ''}
         ${variant === 'outline' ? 'border border-gray-300 hover:bg-gray-50' : ''}
         ${size === 'sm' ? 'px-3 py-1.5 text-sm' : ''}
         ${size === 'md' ? 'px-4 py-2 text-base' : ''}

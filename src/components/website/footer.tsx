@@ -50,25 +50,25 @@ export function Footer() {
   return (
     <footer className="w-full border-t bg-background">
       <div className="mx-auto px-4 py-6">
-        <div className="flex flex-col lg:flex-row justify-between items-center space-y-4">
+        <div className="flex flex-col lg:flex-row justify-between items-center gap-4">
           {/* 左侧 Powered by 信息，根据设置显示 */}
           {settings.showPoweredBy === "true" && (
             <div className="text-sm text-muted-foreground order-first md:order-none flex items-center gap-1">
-              <img src="/logo.svg" alt="Pintree Logo" className="h-4 w-4" />
+              <img src="/logo.svg" alt="MagicNav Logo" className="h-5 w-5" />
               Powered by{' '}
               <Link
-                href="https://pintree.io"
+                href="https://maijukeji.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-primary hover:text-primary/90 transition-colors"
               >
-                Pintree
+                MagicNav
               </Link>
             </div>
           )}
 
           {/* 中间版权信息，支持HTML标签 */}
-          <div className="text-sm text-muted-foreground text-center md:text-left">
+          <div className="text-sm text-muted-foreground text-center md:text-left flex items-center justify-center lg:justify-start">
             <span dangerouslySetInnerHTML={{ __html: settings.copyrightText }}></span>
           </div>
 

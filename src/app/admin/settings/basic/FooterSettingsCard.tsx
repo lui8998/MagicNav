@@ -38,8 +38,8 @@ const FooterSettingsCard = ({
         {/* Powered by 开关 */}
         <div className="flex items-center justify-between">
           <div>
-            <Label htmlFor="showPoweredBy" className="block text-sm font-medium">Show Powered by Pintree</Label>
-            <p className="text-xs text-muted-foreground">Toggle to show or hide the Powered by Pintree text in the footer</p>
+            <Label htmlFor="showPoweredBy" className="block text-sm font-medium">Show Powered by MagicNav</Label>
+            <p className="text-xs text-muted-foreground">Toggle to show or hide the Powered by MagicNav text in the footer</p>
           </div>
           <Switch
             id="showPoweredBy"

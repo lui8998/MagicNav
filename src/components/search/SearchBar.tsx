@@ -316,7 +316,7 @@ export function SearchBar({
 
                 {currentEngine === "Web Search" && (
                   <div className="flex items-center gap-2">
-                    {['Google', 'Bing', 'Yandex', 'Baidu'].map((engine) => (
+                    {['Google', 'Baidu', 'Bing', 'Yandex'].map((engine) => (
                       <button 
                         key={engine}
                         className={`

@@ -78,6 +78,12 @@ export default function BookmarksPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
+  // 每次进入页面、刷新或切换collection时，重置排序状态为默认值
+  useEffect(() => {
+    setSortField("createdAt");
+    setSortOrder("desc");
+  }, [selectedCollectionId]);
+
   useEffect(() => {
     fetchCollections();
   }, []);
@@ -95,6 +101,9 @@ export default function BookmarksPage() {
       // 否则，如果有集合数据，则使用第一个集合的 ID
       if (collectionId) {
         setSelectedCollectionId(collectionId);
+        // 使用默认排序获取书签数据
+        setSortField("createdAt");
+        setSortOrder("desc");
         Promise.all([
           fetchBookmarks(collectionId),
           fetchFolders(collectionId)
@@ -103,6 +112,9 @@ export default function BookmarksPage() {
         const firstCollectionId = data[0].id;
         setSelectedCollectionId(firstCollectionId);
         router.push(`/admin/bookmarks?collection=${firstCollectionId}`);
+        // 使用默认排序获取书签数据
+        setSortField("createdAt");
+        setSortOrder("desc");
         Promise.all([
           fetchBookmarks(firstCollectionId),
           fetchFolders(firstCollectionId)
@@ -353,20 +365,22 @@ export default function BookmarksPage() {
       >
         <div className="flex items-center gap-4">
           <Button 
+            size="sm"
             onClick={() => setIsCreateFolderDialogOpen(true)}
             disabled={!selectedCollectionId || loading}
             variant="outline"
           >
-            <FolderPlus className="w-4 h-4 mr-2" />
-            New Folder
+            <FolderPlus className="w-4 h-4" />
+            <span className="hidden sm:inline ml-2">New Folder</span>
           </Button>
           
           <Button 
+            size="sm"
             onClick={() => setIsCreateDialogOpen(true)}
             disabled={!selectedCollectionId || loading}
           >
-            <Plus className="w-4 h-4 mr-2" />
-            Add Bookmark
+            <Plus className="w-4 h-4" />
+            <span className="hidden sm:inline ml-2">Add Bookmark</span>
           </Button>
         </div>
       </AdminHeader>

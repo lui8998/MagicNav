@@ -1,10 +1,8 @@
-import { NextRequest, NextResponse } from 'next/server'
+import { NextResponse } from 'next/server'
 import { prisma } from "@/lib/prisma";
 
-
-
 export async function GET(
-  request: NextRequest,
+  _request: Request,
   { params }: { params: { id: string } }
 ) {
   try {
@@ -23,6 +21,7 @@ export async function GET(
       }
     })
   } catch (error) {
-    return new NextResponse(null, { status: 500 })
+    console.error('Image API error:', error)
+    return new NextResponse('Internal Server Error', { status: 500 })
   }
 }
