@@ -10,7 +10,6 @@
 
 ## 🔗 Links
 
-- [MagicNav Official Website](https://maijukeji.com)
 - [Demo](https://maiju.tech)
 
 
@@ -40,9 +39,9 @@
 
 ## 👥 Community
 
-- Twitter: [@your_twitter](https://twitter.com/Qyet)
-- GitHub: [github.com/your_github](https://github.com/Qyet)
-- Email: Qyetqin@gmail.com
+- Twitter: [@QyetQin](https://twitter.com/QyetQin)
+- GitHub: [github.com/Qyet/MagicNav](https://github.com/Qyet/MagicNav)
+- Email: qyetqin@gmail.com
 
 ## ❤️ Contributing
 
